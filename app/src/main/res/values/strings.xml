@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Gerenciador de Tarefas Acadêmicas</string>
+
+    <string-array name="prioridades">
+        <item>Baixa</item>
+        <item>Média</item>
+        <item>Alta</item>
+    </string-array>
+
+    <string-array name="filtro_prioridades">
+        <item>Todas</item>
+        <item>Baixa</item>
+        <item>Média</item>
+        <item>Alta</item>
+    </string-array>
+</resources>
